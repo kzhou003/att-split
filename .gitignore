@@ -6,6 +6,9 @@ data/
 *.jpg
 *.jpeg
 *.heic
+# ...except the README screenshots, which only show made-up demo data
+!docs/screenshots/*.png
+demo-data/
 
 node_modules/
 dist/

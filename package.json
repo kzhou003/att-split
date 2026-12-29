@@ -11,7 +11,8 @@
     "dev": "vite",
     "build": "vite build",
     "import": "node scripts/import.mjs",
-    "test": "node --test \"test/*.test.mjs\""
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "vite build --logLevel warn && (node scripts/make-demo.mjs demo-data || true) && ATT_DATA_DIR=demo-data PORT=5190 node server/server.mjs"
   },
   "engines": {
     "node": ">=20"
