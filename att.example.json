@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to att.local.json (git-ignored) and fill in your own people and lines. Amounts are in cents.",
+  "members": [
+    { "id": "alice", "name": "Alice Example", "lines": ["5550100001", "5550100002"], "collect": true },
+    { "id": "bob", "name": "Bob Example", "lines": ["5550100003"], "collect": true },
+    { "id": "me", "name": "Me", "lines": ["5550100004", "5550100005"], "collect": false }
+  ],
+  "settings": {
+    "startDate": "2026-01-15",
+    "perLineMonthly": 4200,
+    "opening": { "5550100001": 24600, "5550100002": 24600, "5550100003": 24600 },
+    "openingNote": "1 月 15 日结清之前的费用，并按每条线 6 个月预存",
+    "openingNoteEn": "on Jan 15, 2026 earlier charges were settled and 6 months were prepaid on this line"
+  }
+}

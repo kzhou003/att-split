@@ -1,0 +1,32 @@
+{
+  "name": "att-split",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only tool to split an AT&T family plan bill per phone line: parse PDF bills, record transfers, explain balances, export PDF statements.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "vite build --logLevel warn && node server/server.mjs",
+    "serve": "node server/server.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "import": "node scripts/import.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tesseract.js": "7.0.0",
+    "unpdf": "2.2.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.5.0",
+    "vite": "6.3.5"
+  }
+}

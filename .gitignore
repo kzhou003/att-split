@@ -1,0 +1,12 @@
+# Personal data never leaves this machine: bills, screenshots, names, phone numbers, balances.
+data/
+*.local.json
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+
+node_modules/
+dist/
+.DS_Store
